@@ -9,8 +9,8 @@ class GzFuelTools11 < Formula
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 cellar: :any, arm64_tahoe:   "efe391138b1b49d01a5849658492c1e9fe6ab59fba2602011c804261cc6db1af"
-    sha256 cellar: :any, arm64_sequoia: "f7455368769300069c9d85a55a8c52b112d00f94f08f295c17c68df48861d4a7"
+    sha256 cellar: :any, arm64_tahoe:   "7624b678753675526df7af24fbedd88e25514a183ef3628f4e1583ca9a6a2293"
+    sha256 cellar: :any, arm64_sequoia: "3a435d7cf997aec6a976f56671e70e3b519304b0eaed74374944a3d9789f3bc0"
   end
 
   depends_on "abseil"
