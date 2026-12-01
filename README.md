@@ -239,7 +239,7 @@ collection | arm64 | [![Build Status][collection-fortress-arm64-badge]][collecti
 ## To build bottles
 
 The https://build.osrfoundation.org jenkins instance is used for building bottles with the following job
-(configured in [brew_release.dsl](https://github.com/ignition-tooling/release-tools/blob/master/jenkins-scripts/dsl/brew_release.dsl)):
+(configured in [brew_release.dsl](https://github.com/gazebo-tooling/release-tools/blob/master/jenkins-scripts/dsl/brew_release.dsl)):
 
 * [![Build Status](https://build.osrfoundation.org/buildStatus/icon?job=generic-release-homebrew_triggered_bottle_builder)](https://build.osrfoundation.org/job/generic-release-homebrew_triggered_bottle_builder/) https://build.osrfoundation.org/job/generic-release-homebrew_triggered_bottle_builder/
 
@@ -250,7 +250,7 @@ The job should appear in the GitHub build status interface for the latest commit
 ![GitHub build status interface screenshot](.github/github_build_status.png)
 
 For example, [#1157](https://github.com/osrf/homebrew-simulation/pull/1157) was created after
-running our [release.py](https://github.com/ignition-tooling/release-tools/blob/master/release.py) script
+running our [release.py](https://github.com/gazebo-tooling/release-tools/blob/master/release.py) script
 and [this comment](https://github.com/osrf/homebrew-simulation/pull/1157#issuecomment-698111311)
 triggered the bottle build, resulting in a successful bottle upload and [a4793387](https://github.com/osrf/homebrew-simulation/commit/a47933878a7e073225acf5ceef0960cd6cfd50b2).
 
@@ -321,7 +321,7 @@ in this tap, it may break our bottles, requiring a rebuild (see
 As the osrf/simulation bottles will be broken immediately upon the merge in homebrew-core,
 it can be useful to disable the broken bottles while waiting for new bottles to be rebuilt.
 The [generic-release-homebrew_remove_dependent_bottles](https://build.osrfoundation.org/job/generic-release-homebrew_remove_dependent_bottles/)
-Jenkins job can be used to bump the revision and remove bottles a specified formula and
+Jenkins job can be used to bump the revision and remove bottles of one (or more) specified formula and
 its bottled dependents.
 For example, the bottle removals from
 [b345308a](https://github.com/osrf/homebrew-simulation/commit/b345308a280fbe9331a4df9329f9e1c5fc88a6e3)
@@ -360,9 +360,9 @@ CI scripts.
       If it is not accessible, an OSRF build farmer should be notified.
     - If [build.osrfoundation.org](https://build.osrfoundation.org) is operational,
       confirm that you have adequate permissions.
-      Currently, you must be a member of the [github.com/ignitionrobotics](https://github.com/ignitionrobotics)
+      Currently, you must be a member of the [github.com/gazebosim](https://github.com/gazebosim)
       org in order to use the `build bottle` trigger phrase (see configuration in
-      [brew_release.dsl](https://github.com/ignition-tooling/release-tools/blob/2ae0424303a5/jenkins-scripts/dsl/brew_release.dsl#L181-L185)).
+      [brew_release.dsl](https://github.com/gazebo-tooling/release-tools/blob/0b2876317770cd955b1ee49bd2d6e1d6181b0a8a/jenkins-scripts/dsl/brew_release.dsl#L203-L207)).
 
 * I'm updating a Formula to build from a specific commit in a git repository.
 How do I get the `sha256` for the tarball corresponding to that commit?
@@ -372,11 +372,11 @@ Also be sure to update the [version](https://github.com/osrf/homebrew-simulation
 Once you have the `tar` file downloaded, run the command `sha256sum <file>`, replacing `<file>` with the file that was downloaded via `wget`.
 The `sha256` will be printed to the console, which can then be used to update the Formula's [sha256](https://github.com/osrf/homebrew-simulation/blob/376e1f471ba492a936e088596dc365f2bec43798/Formula/ignition-sensors5.rb#L6).
 
-* I ran the [release.py](https://github.com/ignition-tooling/release-tools/blob/master/release.py) script multiple
+* I ran the [release.py](https://github.com/gazebo-tooling/release-tools/blob/master/release.py) script multiple
   times for the same release and commented `build bottle` on the pull request, but the bottle building job failed,
   with console output containing the text `Warning: Formula reports different SHA256:`.
     - It's possible that the tarball uploaded at the time the pull request was created was overwritten
-      by a subsequent call to `release.py` (see [ignition-tooling/release-tools#274](https://github.com/ignition-tooling/release-tools/issues/274)).
+      by a subsequent call to `release.py` (see [gazebo-tooling/release-tools#274](https://github.com/gazebo-tooling/release-tools/issues/274)).
       If so, update the `sha256` field for the tarball (see [#1156](https://github.com/osrf/homebrew-simulation/pull/1156)
       and [57fa5defcce](https://github.com/osrf/homebrew-simulation/commit/57fa5defcce) for an example).
 
@@ -385,7 +385,7 @@ The `sha256` will be printed to the console, which can then be used to update th
 The [generic-release-homebrew\_triggered\_bottle\_builder](https://build.osrfoundation.org/job/generic-release-homebrew_triggered_bottle_builder)
 jenkins job currently builds bottles for macOS 15 `arm64_sequoia` and 14 `sonoma` / `arm64_sonoma`
 using the following job configurations and the
-[homebrew\_bottle\_creation.bash](https://github.com/ignition-tooling/release-tools/blob/master/jenkins-scripts/lib/homebrew_bottle_creation.bash)
+[homebrew\_bottle\_creation.bash](https://github.com/gazebo-tooling/release-tools/blob/master/jenkins-scripts/lib/homebrew_bottle_creation.bash)
 script:
 
 * [![Build Status](https://build.osrfoundation.org/buildStatus/icon?job=generic-release-homebrew_triggered_bottle_builder%2Flabel%3Dosx_arm64_sequoia)](https://build.osrfoundation.org/job/generic-release-homebrew_triggered_bottle_builder/label=osx_arm64_sequoia/) https://build.osrfoundation.org/job/generic-release-homebrew_triggered_bottle_builder/label=osx_arm64_sequoia
@@ -397,7 +397,7 @@ it will trigger a subsequent [repository\_uploader\_packages](https://build.osrf
 job that uploads the bottles to s3
 and a [generic-release-homebrew\_pr\_bottle\_hash\_updater](https://build.osrfoundation.org/job/generic-release-homebrew_pr_bottle_hash_updater/)
 job that commits the changes in bottle `sha256` values to the pull request branch
-using [this script](https://github.com/ignition-tooling/release-tools/blob/master/jenkins-scripts/lib/homebrew_bottle_pullrequest.bash).
+using [this script](https://github.com/gazebo-tooling/release-tools/blob/master/jenkins-scripts/lib/homebrew_bottle_pullrequest.bash).
 
 ## Building bottles for newly supported macOS distributions
 
