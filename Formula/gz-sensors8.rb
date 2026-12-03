@@ -9,8 +9,8 @@ class GzSensors8 < Formula
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 cellar: :any, arm64_tahoe:   "6f4ef721dfc5a1db62c1fc39c2009c6b7736753c25a52182b163cd5eaf535bb2"
-    sha256 cellar: :any, arm64_sequoia: "b350067fe53108a7796231754114be2b573b24798c5a9934fa41cb5c5b8d7d21"
+    sha256 cellar: :any, arm64_tahoe:   "887af773af6474b87c4a7e35b8e570cdab583d51c984705bb59f5718a3da170e"
+    sha256 cellar: :any, arm64_sequoia: "738ddcf88b729caf0e68ff314362106e584de0388a8b60b6de92cfebbb9cea65"
   end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
