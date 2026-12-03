@@ -9,8 +9,8 @@ class GzTransport13 < Formula
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "5d447877b1fb4b2782f5f9792a2bd5c87e45759ff3d580bee9691760681bdc66"
-    sha256 arm64_sequoia: "a43efa18cf2f8f0ed7107c556790aa40a105d9e521dd087ea1881c225ab6296d"
+    sha256 arm64_tahoe:   "b96fd5b7d62292fbde702734463e26b508a20e4d3781b4a686e0920787477773"
+    sha256 arm64_sequoia: "749336e7d585960dfb0c67ee1090f5ed388901207cb76114626de75566563f38"
   end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
