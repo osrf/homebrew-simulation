@@ -9,8 +9,8 @@ class GzTransport15 < Formula
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "989f3d3a28882255837e83d1885a0301a98da5d45f9a97e639fe46c061433d71"
-    sha256 arm64_sequoia: "51289d2753dae28168c7b353da405703beb99dc2dd7bde585ddd16384a2a718a"
+    sha256 arm64_tahoe:   "2876e30274fa90daf8d882eb82bb90de7620e4eef449b01723d6dc513534b893"
+    sha256 arm64_sequoia: "9d45e722486362475b167842f6d6c9a19b8e7b22bb425d1a6efc9c6f7684c17d"
   end
 
   depends_on "doxygen" => [:build, :optional]
