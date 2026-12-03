@@ -1,8 +1,8 @@
 class IgnitionTransport11 < Formula
   desc "Transport middleware for robotics"
   homepage "https://ignitionrobotics.org"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/ignition-transport-11.4.3.tar.bz2"
-  sha256 "5d97b55bff19b44e9e862162b94359978b569c73ecb75d86833c59d0dad75d76"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/ignition-transport-11.4.4.tar.bz2"
+  sha256 "8c9be8b0c0f809ae76061941e8500deaf8a6588344fffeae0403fff14f8acb17"
   license "Apache-2.0"
   version_scheme 1
 
