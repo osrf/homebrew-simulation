@@ -1,8 +1,8 @@
 class GzTransport15 < Formula
   desc "Transport middleware for robotics"
   homepage "https://gazebosim.org"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/gz-transport-15.2.0.tar.bz2"
-  sha256 "9d92a09ce32717bddeddd68d2cd886e976af1fbd86a8afe3456043ce4dc7af17"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/gz-transport-15.2.1.tar.bz2"
+  sha256 "1849de106d95a6b78bee69dbc45acc23a642b9d724f31571ee9c1d7d1e397cf9"
   license "Apache-2.0"
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "gz-transport15"
