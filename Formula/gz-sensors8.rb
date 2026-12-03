@@ -1,8 +1,8 @@
 class GzSensors8 < Formula
   desc "Sensors library for robotics applications"
   homepage "https://github.com/gazebosim/gz-sensors"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-sensors/releases/gz-sensors-8.3.0.tar.bz2"
-  sha256 "a5d62442c6728a273d1f44899e34d374aeea5e121170597e456e9960bab8c49c"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-sensors/releases/gz-sensors-8.4.0.tar.bz2"
+  sha256 "5ee3ef578f812e5aae70f654570a4834afed30b2274820f8fe9ce6da7a9f2f9e"
   license "Apache-2.0"
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "gz-sensors8"
