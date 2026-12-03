@@ -10,8 +10,8 @@ class IgnitionTransport11 < Formula
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "2de834b3372c7f0392718b4ec78699298fc54f9fa0d9eeecc67830a659e6461c"
-    sha256 arm64_sequoia: "af626d92232a7907aca0c45fc24d13e1cf11c694c4daf39c0a2ae9a9b35dcf81"
+    sha256 arm64_tahoe:   "a648dcd952567f5fd897afcb0dc7c7d6bbb28c6d82841b4b2e2875cd23539b5a"
+    sha256 arm64_sequoia: "f8102902d89bf84a33e458fbf95799c4450a9407a59c43d9caae1949553d9edc"
   end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
