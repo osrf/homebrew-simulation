@@ -118,8 +118,6 @@ collection | arm64 | [![Build Status][collection-fortress-arm64-badge]][collecti
 [plugin-fortress-arm64-badge]: https://build.osrfoundation.org/buildStatus/icon?job=gz_plugin1-install_bottle-homebrew-arm64
 [plugin-harmonic-arm64]: https://build.osrfoundation.org/job/gz_plugin2-install_bottle-homebrew-arm64
 [plugin-harmonic-arm64-badge]: https://build.osrfoundation.org/buildStatus/icon?job=gz_plugin2-install_bottle-homebrew-arm64
-[plugin-ionic-arm64]: https://build.osrfoundation.org/job/gz_plugin3-install_bottle-homebrew-arm64
-[plugin-ionic-arm64-badge]: https://build.osrfoundation.org/buildStatus/icon?job=gz_plugin3-install_bottle-homebrew-arm64
 [plugin-jetty-arm64]: https://build.osrfoundation.org/job/gz_plugin4-install_bottle-homebrew-arm64
 [plugin-jetty-arm64-badge]: https://build.osrfoundation.org/buildStatus/icon?job=gz_plugin4-install_bottle-homebrew-arm64
 [plugin-rotary-arm64]: https://build.osrfoundation.org/job/gz_rotary_plugin-install_formula-homebrew-arm64
