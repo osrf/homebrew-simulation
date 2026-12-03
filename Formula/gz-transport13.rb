@@ -1,8 +1,8 @@
 class GzTransport13 < Formula
   desc "Transport middleware for robotics"
   homepage "https://gazebosim.org"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/gz-transport-13.7.0.tar.bz2"
-  sha256 "d9ff23f1e940b3db826c959edc422d898f7f141b3823de4b2315257395136843"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/gz-transport-13.7.1.tar.bz2"
+  sha256 "197271a3825c7c70367da94ec5a71137afd8ffce77bc0576e8faab8cf2fa409c"
   license "Apache-2.0"
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "gz-transport13"
