@@ -22,8 +22,6 @@ arches=( \
   arm64 \
 )
 collections=( \
-  fortress \
-  harmonic \
   jetty \
   rotary \
 )
