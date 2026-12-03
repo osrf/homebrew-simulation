@@ -1,10 +1,9 @@
 class GzSim8 < Formula
   desc "Gazebo Sim robot simulator"
   homepage "https://github.com/gazebosim/gz-sim"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-sim/releases/gz-sim-8.15.0.tar.bz2"
-  sha256 "f457478cc8b319be148aa1e7a3bc14042c333c8881c1f92ea6d498344fea891d"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-sim/releases/gz-sim-8.16.0.tar.bz2"
+  sha256 "13afc0e423b1a8617a98694e3b402cb6fb2853bab0cfc70deb8ef3420567cb1c"
   license "Apache-2.0"
-  revision 8
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "gz-sim8"
 
