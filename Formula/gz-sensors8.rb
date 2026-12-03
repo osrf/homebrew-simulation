@@ -1,16 +1,16 @@
 class GzSensors8 < Formula
   desc "Sensors library for robotics applications"
   homepage "https://github.com/gazebosim/gz-sensors"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-sensors/releases/gz-sensors-8.3.0.tar.bz2"
-  sha256 "a5d62442c6728a273d1f44899e34d374aeea5e121170597e456e9960bab8c49c"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-sensors/releases/gz-sensors-8.4.0.tar.bz2"
+  sha256 "5ee3ef578f812e5aae70f654570a4834afed30b2274820f8fe9ce6da7a9f2f9e"
   license "Apache-2.0"
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "gz-sensors8"
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 cellar: :any, arm64_tahoe:   "6f4ef721dfc5a1db62c1fc39c2009c6b7736753c25a52182b163cd5eaf535bb2"
-    sha256 cellar: :any, arm64_sequoia: "b350067fe53108a7796231754114be2b573b24798c5a9934fa41cb5c5b8d7d21"
+    sha256 cellar: :any, arm64_tahoe:   "887af773af6474b87c4a7e35b8e570cdab583d51c984705bb59f5718a3da170e"
+    sha256 cellar: :any, arm64_sequoia: "738ddcf88b729caf0e68ff314362106e584de0388a8b60b6de92cfebbb9cea65"
   end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
