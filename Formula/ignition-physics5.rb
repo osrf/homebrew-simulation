@@ -4,7 +4,7 @@ class IgnitionPhysics5 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-physics/releases/ignition-physics-5.4.1.tar.bz2"
   sha256 "8cb21cdc7cee1872701c8d6750c27ca484cb778e2b5049ee46de9b1972e54eee"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   # head "https://github.com/gazebosim/gz-physics.git", branch: "ign-physics5"
 
