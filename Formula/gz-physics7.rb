@@ -4,7 +4,7 @@ class GzPhysics7 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-physics/releases/gz-physics-7.9.0.tar.bz2"
   sha256 "dbe0ece116d5cf5c331c9b98d840e0b5fb5a20c696117dcea743f0e31a8ad812"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   # head "https://github.com/gazebosim/gz-physics.git", branch: "gz-physics7"
 
