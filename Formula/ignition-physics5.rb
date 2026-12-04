@@ -4,7 +4,13 @@ class IgnitionPhysics5 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-physics/releases/ignition-physics-5.4.1.tar.bz2"
   sha256 "8cb21cdc7cee1872701c8d6750c27ca484cb778e2b5049ee46de9b1972e54eee"
   license "Apache-2.0"
-  revision 1
+  revision 2
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "1a82527093374ac1fed964c3449fa27c0fd9410d8f8dc960060e18a3f9256685"
+    sha256 cellar: :any, arm64_sequoia: "68d1d8fb25db74a931c49e7e91dbc87114f4696116a1dad68abb2fba66ed2154"
+  end
 
   # head "https://github.com/gazebosim/gz-physics.git", branch: "ign-physics5"
 
