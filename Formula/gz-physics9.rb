@@ -8,6 +8,12 @@ class GzPhysics9 < Formula
 
   head "https://github.com/gazebosim/gz-physics.git", branch: "gz-physics9"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "5d18eeb585b3d0c4efe6365863b6b6a5cfce2ef3e5ea7cc6b37f3a3efbdb4348"
+    sha256 arm64_sequoia: "edb12ec25d873ccb9b57bc55f7f8794ba93d16481a99f79206039884e18ad880"
+  end
+
   depends_on "cmake" => [:build, :test]
 
   depends_on "assimp"
