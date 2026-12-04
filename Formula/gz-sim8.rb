@@ -9,8 +9,8 @@ class GzSim8 < Formula
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "e1b6883169a33d0329be680a39e28722822ee3bbc43de4a8afd315b721980024"
-    sha256 arm64_sequoia: "14692363f6ab5c1d3d8212683155e13db05dcdc6e6e5363cb52f88a7791f5858"
+    sha256 arm64_tahoe:   "666a096e7cab2d7b5c7737757278407b46e1309f9391c119483d0e0bebb53a9e"
+    sha256 arm64_sequoia: "4c6390d117be2ab9b9899fbd308c6ca8a94d6d825b4e9165d56d085e85db90a4"
   end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
