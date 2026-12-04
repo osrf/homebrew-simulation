@@ -1,17 +1,16 @@
 class GzSim8 < Formula
   desc "Gazebo Sim robot simulator"
   homepage "https://github.com/gazebosim/gz-sim"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-sim/releases/gz-sim-8.15.0.tar.bz2"
-  sha256 "f457478cc8b319be148aa1e7a3bc14042c333c8881c1f92ea6d498344fea891d"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-sim/releases/gz-sim-8.16.0.tar.bz2"
+  sha256 "13afc0e423b1a8617a98694e3b402cb6fb2853bab0cfc70deb8ef3420567cb1c"
   license "Apache-2.0"
-  revision 8
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "gz-sim8"
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "e1b6883169a33d0329be680a39e28722822ee3bbc43de4a8afd315b721980024"
-    sha256 arm64_sequoia: "14692363f6ab5c1d3d8212683155e13db05dcdc6e6e5363cb52f88a7791f5858"
+    sha256 arm64_tahoe:   "666a096e7cab2d7b5c7737757278407b46e1309f9391c119483d0e0bebb53a9e"
+    sha256 arm64_sequoia: "4c6390d117be2ab9b9899fbd308c6ca8a94d6d825b4e9165d56d085e85db90a4"
   end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
