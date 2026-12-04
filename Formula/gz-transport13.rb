@@ -4,6 +4,7 @@ class GzTransport13 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/gz-transport-13.7.1.tar.bz2"
   sha256 "197271a3825c7c70367da94ec5a71137afd8ffce77bc0576e8faab8cf2fa409c"
   license "Apache-2.0"
+  revision 1
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "gz-transport13"
 
