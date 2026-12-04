@@ -4,7 +4,13 @@ class GzPhysics7 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-physics/releases/gz-physics-7.9.0.tar.bz2"
   sha256 "dbe0ece116d5cf5c331c9b98d840e0b5fb5a20c696117dcea743f0e31a8ad812"
   license "Apache-2.0"
-  revision 1
+  revision 2
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "30a64153db731629ebcb52bdc0a64071a77f4eb5ac665c4e823b39a2b18bc911"
+    sha256 arm64_sequoia: "67657682ca70f90a9fd043dfc4319df6b1daa098109ffbd4d382b0bdb18e239f"
+  end
 
   # head "https://github.com/gazebosim/gz-physics.git", branch: "gz-physics7"
 
