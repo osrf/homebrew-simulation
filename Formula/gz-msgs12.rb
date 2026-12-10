@@ -4,14 +4,9 @@ class GzMsgs12 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-msgs/releases/gz-msgs-12.1.0.tar.bz2"
   sha256 "3aebbe7631dd49ed3e4814d66c7d4a925042e133b7730350d030464857fc466c"
   license "Apache-2.0"
+  revision 1
 
   head "https://github.com/gazebosim/gz-msgs.git", branch: "gz-msgs12"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "213a9a4c0d9cdb32d500875e5129a9f8c4aa04252f3ecb89a864b5034a819b6d"
-    sha256 arm64_sequoia: "ec5eb0e463c7dcebe04fcd2063f73c694350e8335bb0aaa59044e7fcb95070b9"
-  end
 
   depends_on "python@3.12" => [:build, :test]
   depends_on "python@3.13" => [:build, :test]
