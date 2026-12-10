@@ -28,6 +28,11 @@ class GzRotaryRendering < Formula
     cmake_args << "-DBUILD_TESTING=OFF"
     cmake_args << "-DCMAKE_INSTALL_RPATH=#{rpaths.join(";")}"
 
+    # Prefer the macOS framework over an unrelated Homebrew Mesa installation.
+    if OS.mac?
+      cmake_args << "-DOPENGL_gl_LIBRARY=#{MacOS.sdk_path}/System/Library/Frameworks/OpenGL.framework"
+    end
+
     # Use a build folder
     mkdir "build" do
       system "cmake", "-S", "..", "-B", ".", *cmake_args
