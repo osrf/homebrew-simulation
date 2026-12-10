@@ -1,8 +1,8 @@
 class GzFuelTools11 < Formula
   desc "Tools for using Fuel API to download robot models"
   homepage "https://gazebosim.org"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-fuel-tools/releases/gz-fuel_tools-11.0.1.tar.bz2"
-  sha256 "3c4c58ea13718090245f98c1bf2d58f504836ad6b47af59ca0357fd928347033"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-fuel-tools/releases/gz-fuel_tools-11.0.2.tar.bz2"
+  sha256 "1b13bdcc3f7f943e992d31f19e3a12e50f59e540924151f93a6daaf4ecb304d1"
   license "Apache-2.0"
 
   head "https://github.com/gazebosim/gz-fuel-tools.git", branch: "gz-fuel-tools11"
