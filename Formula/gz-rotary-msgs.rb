@@ -30,6 +30,8 @@ class GzRotaryMsgs < Formula
 
   conflicts_with "gz-jetty-msgs", because: "both install gz-msgs"
 
+  deny_network_access!
+
   def install
     rpaths = [
       rpath,

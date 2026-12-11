@@ -29,6 +29,8 @@ class GzRotaryMath < Formula
 
   conflicts_with "gz-jetty-math", because: "both install gz-math"
 
+  deny_network_access!
+
   def install
     cmake_args = std_cmake_args
     cmake_args << "-DBUILD_TESTING=OFF"

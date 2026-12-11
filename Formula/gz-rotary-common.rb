@@ -20,6 +20,8 @@ class GzRotaryCommon < Formula
 
   conflicts_with "gz-jetty-common", because: "both install gz-common"
 
+  deny_network_access!
+
   def install
     cmake_args = std_cmake_args
     cmake_args << "-DBUILD_TESTING=OFF"

@@ -23,6 +23,8 @@ class GzRotary < Formula
   depends_on "gz-rotary-transport"
   depends_on "gz-rotary-utils"
 
+  deny_network_access!
+
   def install
     mkdir "build" do
       system "cmake", "-S", "..", "-B", ".", *std_cmake_args

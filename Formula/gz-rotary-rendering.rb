@@ -19,6 +19,8 @@ class GzRotaryRendering < Formula
 
   conflicts_with "gz-jetty-rendering", because: "both install gz-rendering"
 
+  deny_network_access!
+
   def install
     rpaths = [
       rpath,

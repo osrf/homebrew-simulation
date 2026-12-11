@@ -14,6 +14,8 @@ class GzRotaryUtils < Formula
 
   conflicts_with "gz-jetty-utils", because: "both install gz-utils"
 
+  deny_network_access!
+
   def install
     cmake_args = std_cmake_args
     cmake_args << "-DBUILD_TESTING=OFF"
