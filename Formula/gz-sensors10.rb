@@ -4,7 +4,7 @@ class GzSensors10 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-sensors/releases/gz-sensors-10.2.0.tar.bz2"
   sha256 "8e2fe386461e8c54399203013e50d2ae15b93d596a1867cbbd46f31db58061c7"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "gz-sensors10"
 
