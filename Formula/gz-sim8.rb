@@ -8,6 +8,12 @@ class GzSim8 < Formula
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "gz-sim8"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "598f781d518e18c3b0e47a445a7189ae14197642c5fc88b6ff167491958cadd7"
+    sha256 arm64_sequoia: "993b1178b3f7905d87cc8f78810b8e860e78bb3d4ce4228dcb31bc72df434d3b"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "cmake" => :build

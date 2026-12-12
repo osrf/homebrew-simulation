@@ -8,6 +8,12 @@ class GzLaunch7 < Formula
 
   head "https://github.com/gazebosim/gz-launch.git", branch: "gz-launch7"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "6f2e06d8f355cf53a210dac71e86fbbce9014b84b88167817da05146b87a9532"
+    sha256 arm64_sequoia: "16c0acd9f617dc2b9cbc2c8caa4f31abc61ba5010a61713027cc628407f2f253"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "cmake" => :build

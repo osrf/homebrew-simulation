@@ -8,6 +8,12 @@ class GzFuelTools9 < Formula
 
   head "https://github.com/gazebosim/gz-fuel-tools.git", branch: "gz-fuel-tools9"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "c1828fe7d4256ab1bf263e951f09baedcdfce55c7dbd07639db340d5f0f3a5d6"
+    sha256 cellar: :any, arm64_sequoia: "8b3631e9d19c3caac2b41443954ae58315a61703c802ba4a4de5344a5ae16652"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "abseil"
