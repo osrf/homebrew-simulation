@@ -8,6 +8,12 @@ class IgnitionFuelTools7 < Formula
 
   head "https://github.com/gazebosim/gz-fuel-tools.git", branch: "ign-fuel-tools7"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "62a71e5bdca23aa1677533b37a85afe2e8c3d2140a7938fea621d2c21d100bb6"
+    sha256 cellar: :any, arm64_sequoia: "0437e99e47b473bc56dc1d844e6187c3ff1513ff12765e27144bd15b03c0007a"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "abseil"

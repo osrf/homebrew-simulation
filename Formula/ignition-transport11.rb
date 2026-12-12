@@ -9,6 +9,12 @@ class IgnitionTransport11 < Formula
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "ign-transport11"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "48e2e47d7c7154f59686e98f8448a67ac69bbed5cb328e4e0d67ee733ecdeeb6"
+    sha256 arm64_sequoia: "b9b171a92f5df15193bd794d1a62f0b9169d32c358a5385e449afdb8a1fc0c02"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "doxygen" => [:build, :optional]

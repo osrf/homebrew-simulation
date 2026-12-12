@@ -8,6 +8,12 @@ class IgnitionGazebo6 < Formula
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "ign-gazebo6"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "babee7f3dae6a2ea096d11cad2d99d4e92351ba4d779124c1b4fa75f761bf75b"
+    sha256 arm64_sequoia: "39927a7f32ac044b67432538ce14c299019a2132abfc5511e5bc79eaccb2ba29"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "cmake" => :build
