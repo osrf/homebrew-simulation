@@ -4,7 +4,7 @@ class GzTransport15 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/gz-transport-15.2.1.tar.bz2"
   sha256 "1849de106d95a6b78bee69dbc45acc23a642b9d724f31571ee9c1d7d1e397cf9"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "gz-transport15"
 
