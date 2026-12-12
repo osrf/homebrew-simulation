@@ -13,6 +13,8 @@ class GzRotaryPlugin < Formula
 
   conflicts_with "gz-jetty-plugin", because: "both install gz-plugin"
 
+  deny_network_access!
+
   def install
     rpaths = [
       rpath,

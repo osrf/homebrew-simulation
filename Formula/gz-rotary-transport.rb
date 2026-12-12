@@ -38,6 +38,8 @@ class GzRotaryTransport < Formula
 
   conflicts_with "gz-jetty-transport", because: "both install gz-transport"
 
+  deny_network_access!
+
   def install
     rpaths = [
       rpath,

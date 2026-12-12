@@ -24,6 +24,8 @@ class GzRotarySensors < Formula
 
   conflicts_with "gz-jetty-sensors", because: "both install gz-sensors"
 
+  deny_network_access!
+
   def install
     cmake_args = std_cmake_args
     cmake_args << "-DBUILD_TESTING=OFF"

@@ -51,6 +51,8 @@ class GzRotarySim < Formula
 
   conflicts_with "gz-jetty-sim", because: "both install gz-sim"
 
+  allow_network_access! :test
+
   def install
     rpaths = [
       rpath,
