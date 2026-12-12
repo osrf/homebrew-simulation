@@ -4,14 +4,9 @@ class GzGui8 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-gui/releases/gz-gui-8.5.0.tar.bz2"
   sha256 "a83b92da8fe6f76900705d1523e622828cf9d9ccfef28a434b213b4170c77ca5"
   license "Apache-2.0"
+  revision 1
 
   head "https://github.com/gazebosim/gz-gui.git", branch: "gz-gui8"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "cedf4e67c3002724b0f49f176194d1e315a2851d2023960684b1c1db735a6d69"
-    sha256 arm64_sequoia: "9bae0ec13424eecbaeb2c1d24fcb195f639093b6107fec5a9dbc68ccce4c8e7d"
-  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 

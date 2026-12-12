@@ -4,14 +4,9 @@ class IgnitionMsgs8 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-msgs/releases/ignition-msgs-8.7.2.tar.bz2"
   sha256 "9e5c435843bfdf97d938ccd7e6de6e57200c03bc92e94d43fa9c07a314c4570f"
   license "Apache-2.0"
+  revision 1
 
   head "https://github.com/gazebosim/gz-msgs.git", branch: "ign-msgs8"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 cellar: :any, arm64_tahoe:   "c45bff3cc641732a65abdb0269a8a11ce885f5c3e8c01e50259fb59e33a67c59"
-    sha256 cellar: :any, arm64_sequoia: "0c7d982502e0b0853bfba8790012cfb2f2cb196901dce67e28b5b9eae5c9da95"
-  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
