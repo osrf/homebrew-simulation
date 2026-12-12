@@ -4,14 +4,9 @@ class GzSim8 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-sim/releases/gz-sim-8.16.0.tar.bz2"
   sha256 "13afc0e423b1a8617a98694e3b402cb6fb2853bab0cfc70deb8ef3420567cb1c"
   license "Apache-2.0"
+  revision 1
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "gz-sim8"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "666a096e7cab2d7b5c7737757278407b46e1309f9391c119483d0e0bebb53a9e"
-    sha256 arm64_sequoia: "4c6390d117be2ab9b9899fbd308c6ca8a94d6d825b4e9165d56d085e85db90a4"
-  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 

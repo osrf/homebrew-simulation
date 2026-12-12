@@ -4,14 +4,9 @@ class GzSensors8 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-sensors/releases/gz-sensors-8.4.0.tar.bz2"
   sha256 "5ee3ef578f812e5aae70f654570a4834afed30b2274820f8fe9ce6da7a9f2f9e"
   license "Apache-2.0"
+  revision 1
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "gz-sensors8"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 cellar: :any, arm64_tahoe:   "887af773af6474b87c4a7e35b8e570cdab583d51c984705bb59f5718a3da170e"
-    sha256 cellar: :any, arm64_sequoia: "738ddcf88b729caf0e68ff314362106e584de0388a8b60b6de92cfebbb9cea65"
-  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
