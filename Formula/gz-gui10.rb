@@ -4,7 +4,7 @@ class GzGui10 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-gui/releases/gz-gui-10.2.0.tar.bz2"
   sha256 "371763062658782d04db5e768bc8d2db2ab20cca50af7e4e1700db8103dbffc5"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   head "https://github.com/gazebosim/gz-gui.git", branch: "gz-gui10"
 
