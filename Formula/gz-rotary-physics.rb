@@ -29,6 +29,9 @@ class GzRotaryPhysics < Formula
 
   conflicts_with "gz-jetty-physics", because: "both install gz-physics"
 
+  # mujoco is fetched from github and vendored
+  allow_network_access! :build
+
   def install
     rpaths = [
       rpath,

@@ -23,6 +23,8 @@ class GzRotaryFuelTools < Formula
 
   conflicts_with "gz-jetty-fuel-tools", because: "both install gz-fuel-tools"
 
+  deny_network_access!
+
   def install
     cmake_args = std_cmake_args
     cmake_args << "-DBUILD_TESTING=Off"

@@ -36,6 +36,8 @@ class GzRotarySdformat < Formula
 
   conflicts_with "gz-jetty-sdformat", because: "both install gz-sdformat"
 
+  deny_network_access!
+
   def install
     rpaths = [
       rpath,

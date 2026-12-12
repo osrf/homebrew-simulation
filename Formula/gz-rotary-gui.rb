@@ -30,6 +30,8 @@ class GzRotaryGui < Formula
 
   conflicts_with "gz-jetty-gui", because: "both install gz-gui"
 
+  allow_network_access! :test
+
   def install
     rpaths = [
       rpath,

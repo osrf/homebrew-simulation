@@ -12,6 +12,8 @@ class GzRotaryTools < Formula
 
   conflicts_with "gz-jetty-tools", because: "both install bin/gz"
 
+  deny_network_access!
+
   def install
     inreplace "src/gz.in" do |s|
       s.gsub! "@CMAKE_INSTALL_PREFIX@", HOMEBREW_PREFIX

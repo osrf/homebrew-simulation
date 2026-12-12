@@ -10,6 +10,8 @@ class GzRotaryCmake < Formula
 
   conflicts_with "gz-jetty-cmake", because: "both install gz-cmake"
 
+  deny_network_access!
+
   def install
     cmake_args = std_cmake_args
     cmake_args << "-DBUILD_TESTING=OFF"
