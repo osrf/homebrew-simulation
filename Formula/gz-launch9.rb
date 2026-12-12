@@ -8,6 +8,12 @@ class GzLaunch9 < Formula
 
   head "https://github.com/gazebosim/gz-launch.git", branch: "gz-launch9"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "aea2c450436821f5dedabf0ab02cb894ed29f0e248104b3ea450b76d42c034ca"
+    sha256 arm64_sequoia: "bff78ee8bc6c1400f5f5bbb49e32074c41385926c8c8398d37b7eb9ebcd2b10f"
+  end
+
   depends_on "cmake" => :build
   depends_on "pkgconf" => :build
 

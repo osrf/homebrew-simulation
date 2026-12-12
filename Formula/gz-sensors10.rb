@@ -8,6 +8,12 @@ class GzSensors10 < Formula
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "gz-sensors10"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "fa30ad817c6c9ddc24756ee80934ec2980be9588e1012ee182b97633348b178a"
+    sha256 cellar: :any, arm64_sequoia: "3565844027aaae4c8a166e585496c3723ffc1721730f7c553bde1ba746f5b8ca"
+  end
+
   depends_on "cmake" => [:build, :test]
   depends_on "pkgconf" => [:build, :test]
 

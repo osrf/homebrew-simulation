@@ -8,6 +8,12 @@ class GzMsgs12 < Formula
 
   head "https://github.com/gazebosim/gz-msgs.git", branch: "gz-msgs12"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "56f1df682db710a9d0da6c95540c7abb3b0275f4389fd0e865218736975d3d96"
+    sha256 arm64_sequoia: "1192aac2b8fbcaf43ae41facd6e0af89daf57dc10623181e712e46dd071f43fc"
+  end
+
   depends_on "python@3.12" => [:build, :test]
   depends_on "python@3.13" => [:build, :test]
   depends_on "python@3.14" => [:build, :test]

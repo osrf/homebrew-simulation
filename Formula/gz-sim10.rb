@@ -8,6 +8,12 @@ class GzSim10 < Formula
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "gz-sim10"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "ef9dbd0b4f99a65b7b96d0b1829a3da27253615dfd6b2d419e614ebd7622f1ae"
+    sha256 arm64_sequoia: "b7fae8225ce267dec5699311ddae4ef55b0525941e293714ef852f17b7279fee"
+  end
+
   depends_on "cmake" => :build
   depends_on "pybind11" => :build
   depends_on "abseil"
