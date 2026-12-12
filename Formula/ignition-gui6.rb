@@ -4,7 +4,7 @@ class IgnitionGui6 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-gui/releases/ignition-gui-6.10.0.tar.bz2"
   sha256 "634a581781292d16e6f4bfeb28ccc529aea54e52119480a5d57a049b10a594f6"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   head "https://github.com/gazebosim/gz-gui.git", branch: "ign-gui6"
 
