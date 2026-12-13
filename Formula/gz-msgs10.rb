@@ -4,7 +4,13 @@ class GzMsgs10 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-msgs/releases/gz-msgs-10.4.0.tar.bz2"
   sha256 "27eaee86f39765f979e5b010775d79c28ea74f9ded3c698aa7d6ced3606394be"
   license "Apache-2.0"
-  revision 9
+  revision 10
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "7d6c44e194cdb4c1de9369c5bfbebe1721934089acd4630b5b34b201f8c0f6d3"
+    sha256 arm64_sequoia: "cede31ae62a210bbc36adcbad6fc05a417c605c19f3d7e97851c7ced8b037526"
+  end
 
   # head "https://github.com/gazebosim/gz-msgs.git", branch: "gz-msgs10"
 

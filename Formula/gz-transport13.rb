@@ -4,9 +4,15 @@ class GzTransport13 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/gz-transport-13.7.1.tar.bz2"
   sha256 "197271a3825c7c70367da94ec5a71137afd8ffce77bc0576e8faab8cf2fa409c"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "gz-transport13"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "e3f567e2b6dd23b947d3d454e29286477579ad9e27452d4f8d21edeedc8189f1"
+    sha256 arm64_sequoia: "5a7931bee34d31e2a6ec10900daff5a7a4a1840c145f6f5175d3ff3ef5850775"
+  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
