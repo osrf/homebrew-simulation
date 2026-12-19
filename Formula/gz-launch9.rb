@@ -4,15 +4,9 @@ class GzLaunch9 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-launch/releases/gz-launch-9.0.1.tar.bz2"
   sha256 "096f66cd2a5b58dc8ca93e9bc33c65e0cf82af7472f154fc2d8a955bc762cd5f"
   license "Apache-2.0"
-  revision 20
+  revision 21
 
   head "https://github.com/gazebosim/gz-launch.git", branch: "gz-launch9"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "aea2c450436821f5dedabf0ab02cb894ed29f0e248104b3ea450b76d42c034ca"
-    sha256 arm64_sequoia: "bff78ee8bc6c1400f5f5bbb49e32074c41385926c8c8398d37b7eb9ebcd2b10f"
-  end
 
   depends_on "cmake" => :build
   depends_on "pkgconf" => :build

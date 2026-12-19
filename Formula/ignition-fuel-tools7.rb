@@ -4,15 +4,9 @@ class IgnitionFuelTools7 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-fuel-tools/releases/ignition-fuel_tools-7.3.1.tar.bz2"
   sha256 "b8224c574406147ae008ed9a0ac459f1e2582f6aaef7ba44e1fd1c5ac97b6de8"
   license "Apache-2.0"
-  revision 54
+  revision 55
 
   head "https://github.com/gazebosim/gz-fuel-tools.git", branch: "ign-fuel-tools7"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 cellar: :any, arm64_tahoe:   "62a71e5bdca23aa1677533b37a85afe2e8c3d2140a7938fea621d2c21d100bb6"
-    sha256 cellar: :any, arm64_sequoia: "0437e99e47b473bc56dc1d844e6187c3ff1513ff12765e27144bd15b03c0007a"
-  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
