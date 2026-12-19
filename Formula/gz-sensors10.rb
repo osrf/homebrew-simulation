@@ -4,15 +4,9 @@ class GzSensors10 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-sensors/releases/gz-sensors-10.2.0.tar.bz2"
   sha256 "8e2fe386461e8c54399203013e50d2ae15b93d596a1867cbbd46f31db58061c7"
   license "Apache-2.0"
-  revision 2
+  revision 3
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "gz-sensors10"
-
-  bottle do
-    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 cellar: :any, arm64_tahoe:   "fa30ad817c6c9ddc24756ee80934ec2980be9588e1012ee182b97633348b178a"
-    sha256 cellar: :any, arm64_sequoia: "3565844027aaae4c8a166e585496c3723ffc1721730f7c553bde1ba746f5b8ca"
-  end
 
   depends_on "cmake" => [:build, :test]
   depends_on "pkgconf" => [:build, :test]
