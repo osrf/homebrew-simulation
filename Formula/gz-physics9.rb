@@ -1,10 +1,9 @@
 class GzPhysics9 < Formula
   desc "Physics library for robotics applications"
   homepage "https://github.com/gazebosim/gz-physics"
-  url "https://osrf-distributions.s3.amazonaws.com/gz-physics/releases/gz-physics-9.6.1.tar.bz2"
-  sha256 "f602d695a19ed113cb152b330fd09ae346d01b96012316dad6d11e93d5b3e04f"
+  url "https://osrf-distributions.s3.amazonaws.com/gz-physics/releases/gz-physics-9.6.2.tar.bz2"
+  sha256 "35952c38d08de77b74fb4cc7843a0531963aa46e221f88f6c3c2a575d758ef44"
   license "Apache-2.0"
-  revision 2
 
   head "https://github.com/gazebosim/gz-physics.git", branch: "gz-physics9"
 
