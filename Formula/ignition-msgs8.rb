@@ -4,7 +4,7 @@ class IgnitionMsgs8 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-msgs/releases/ignition-msgs-8.7.2.tar.bz2"
   sha256 "9e5c435843bfdf97d938ccd7e6de6e57200c03bc92e94d43fa9c07a314c4570f"
   license "Apache-2.0"
-  revision 3
+  revision 4
 
   head "https://github.com/gazebosim/gz-msgs.git", branch: "ign-msgs8"
 
