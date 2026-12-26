@@ -13,7 +13,7 @@ class GzCmake3 < Formula
     sha256 cellar: :any_skip_relocation, arm64_sequoia: "dd61d401a49ff69b0d9991eb3d312132183a700401f483252eed3e76e25a47eb"
   end
 
-  deprecate! date: "2027-01-10", because: "freeimage is disabled"
+  deprecate! date: "2027-01-20", because: "freeimage is disabled"
 
   depends_on "cmake"
   depends_on "pkgconf"
