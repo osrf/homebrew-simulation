@@ -8,6 +8,12 @@ class GzTransport15 < Formula
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "gz-transport15"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "9de2858013bdb66e7cc98abbee2f8ec2ff8ed1c3c32179d0113b3fd64a22816b"
+    sha256 arm64_sequoia: "1deee62a80b4ff57a37193138cc94873a5e43b998a72db5b1d18545b25008f94"
+  end
+
   depends_on "doxygen" => [:build, :optional]
   depends_on "pybind11" => :build
   depends_on "python@3.12" => [:build, :test]

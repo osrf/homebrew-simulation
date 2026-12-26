@@ -8,6 +8,12 @@ class GzFuelTools11 < Formula
 
   head "https://github.com/gazebosim/gz-fuel-tools.git", branch: "gz-fuel-tools11"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "c3bda4b667f8d0c59dd0bd93f934edd14bb8059ede12d1c45ce2db78f32bafb1"
+    sha256 cellar: :any, arm64_sequoia: "c897c209f8420498e8d9dc7c4aed838e8511021208f38ece5140091004840882"
+  end
+
   depends_on "abseil"
   depends_on "cmake"
   depends_on "fmt"

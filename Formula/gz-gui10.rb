@@ -8,6 +8,12 @@ class GzGui10 < Formula
 
   head "https://github.com/gazebosim/gz-gui.git", branch: "gz-gui10"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "f4d31237bdb24f2ddb1966dfdc7679623e969446facdd1c1e5e30cd026f83fa8"
+    sha256 arm64_sequoia: "452dd9f9c09ab5292a71b2b2d461f02912fa9ec66dfe6f74a966d79092162bdf"
+  end
+
   depends_on "cmake" => [:build, :test]
   depends_on "pkgconf" => [:build, :test]
   depends_on "abseil"
