@@ -4,9 +4,15 @@ class GzSim10 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-sim/releases/gz-sim-10.7.0.tar.bz2"
   sha256 "b864d91aa703ae5ca6163a70b9fcc87b15d285f98ea800378f0414ac048f5ef6"
   license "Apache-2.0"
-  revision 3
+  revision 4
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "gz-sim10"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "7c0db1a488659862758963a9c3f167610ab0175b89e033c2750e5ac12aa72853"
+    sha256 arm64_sequoia: "d6fda54cf96e7ee34ab2cf7644241533524eebdef2e7b984b807ed9578bbc776"
+  end
 
   depends_on "cmake" => :build
   depends_on "pybind11" => :build
