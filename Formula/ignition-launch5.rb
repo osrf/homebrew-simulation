@@ -8,6 +8,12 @@ class IgnitionLaunch5 < Formula
 
   head "https://github.com/gazebosim/gz-launch.git", branch: "ign-launch5"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "95f306289b42a0f5ec68b736f6d17833dee5055ca4ab26a5d2d871904d1aa235"
+    sha256 arm64_sequoia: "20b537473a16fb98289437c14acab51512ed1168bcb1f569f9f19578d3497a6e"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "cmake" => :build

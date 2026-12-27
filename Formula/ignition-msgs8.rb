@@ -8,6 +8,12 @@ class IgnitionMsgs8 < Formula
 
   head "https://github.com/gazebosim/gz-msgs.git", branch: "ign-msgs8"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "cc8d41770208e4c7e263e8c2b813d9621e6ae7a581c0b90082a38b645f38545a"
+    sha256 cellar: :any, arm64_sequoia: "2e821cfed7e2eca9d4e9be10d0e801d2a6d6757377872ea514789713f226de4b"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "abseil"

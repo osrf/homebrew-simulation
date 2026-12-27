@@ -8,6 +8,12 @@ class IgnitionSensors6 < Formula
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "ign-sensors6"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "b0fc73733e5bfd5b28853915616fa4cd07cdd0f92580b128c3730e56ffffce25"
+    sha256 cellar: :any, arm64_sequoia: "181b3b9859a8f2b504e7eb8e3a495d3386020b1524e4e0d16db259b29ff053e9"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "cmake" => [:build, :test]

@@ -8,6 +8,12 @@ class IgnitionGui6 < Formula
 
   head "https://github.com/gazebosim/gz-gui.git", branch: "ign-gui6"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "c5e332cfdfac3c7c4bcb1403183b162d5c6abd49c425db97418109f8c5f1f15d"
+    sha256 arm64_sequoia: "95920b897d1d1e21a29d4b9258e3986e7a2cc9b025524ad316a0f8cfae529c99"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "cmake" => [:build, :test]
