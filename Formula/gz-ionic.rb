@@ -11,6 +11,7 @@ class GzIonic < Formula
   head "https://github.com/gazebosim/gz-ionic.git", branch: "main"
 
   deprecate! date: "2026-12-15", because: :deprecated_upstream
+  disable! date: "2027-01-25", because: :deprecated_upstream
 
   depends_on "cmake" => :build
 

@@ -14,6 +14,7 @@ class GzMsgs11 < Formula
   end
 
   deprecate! date: "2026-12-15", because: :deprecated_upstream
+  disable! date: "2027-01-25", because: :deprecated_upstream
 
   depends_on "python@3.12" => [:build, :test]
   depends_on "python@3.13" => [:build, :test]
