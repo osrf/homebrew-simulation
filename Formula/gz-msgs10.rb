@@ -6,6 +6,12 @@ class GzMsgs10 < Formula
   license "Apache-2.0"
   revision 12
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "16dabbc8676b0e9fdcdebf5c0e15f77db71b610ed66f6c838fa125e404266993"
+    sha256 arm64_sequoia: "40cb63421f80c78b3753828241ff1bb9a1fb360e9fbe8a605fe11bc7af1a7901"
+  end
+
   # head "https://github.com/gazebosim/gz-msgs.git", branch: "gz-msgs10"
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"

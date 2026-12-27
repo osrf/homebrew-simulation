@@ -8,6 +8,12 @@ class GzSensors8 < Formula
 
   head "https://github.com/gazebosim/gz-sensors.git", branch: "gz-sensors8"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "beb2ecae05666d4a27a668563747743bbb93e640af03d9df2a3584693d25768c"
+    sha256 cellar: :any, arm64_sequoia: "43b359621d2f53731435c8131e0778f7dc857347ae2041249923526d683edf01"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "cmake" => [:build, :test]

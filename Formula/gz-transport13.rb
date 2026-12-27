@@ -8,6 +8,12 @@ class GzTransport13 < Formula
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "gz-transport13"
 
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "c1e57f98b99b5847075c9f20504aae112b35b982e4f336feeaa9d4ea189a151e"
+    sha256 arm64_sequoia: "3cb3e8dc5164e6fed377714abaf6a3d6d1aa1ba0efa7d54f6f814081ea335867"
+  end
+
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
   depends_on "doxygen" => [:build, :optional]
