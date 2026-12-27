@@ -9,8 +9,8 @@ class GzPhysics9 < Formula
 
   bottle do
     root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
-    sha256 arm64_tahoe:   "5d18eeb585b3d0c4efe6365863b6b6a5cfce2ef3e5ea7cc6b37f3a3efbdb4348"
-    sha256 arm64_sequoia: "edb12ec25d873ccb9b57bc55f7f8794ba93d16481a99f79206039884e18ad880"
+    sha256 arm64_tahoe:   "0c596def763a5b5b8e57d0ffe6c871473e5cf2dcbbff5b01fe09cad4bb81889b"
+    sha256 arm64_sequoia: "a43c26a68e5a5c961eb3ca6f84f011699d594d3c552c6bfdc02ecf5065e902a8"
   end
 
   depends_on "cmake" => [:build, :test]
