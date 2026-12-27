@@ -4,10 +4,16 @@ class IgnitionTransport11 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-transport/releases/ignition-transport-11.4.4.tar.bz2"
   sha256 "8c9be8b0c0f809ae76061941e8500deaf8a6588344fffeae0403fff14f8acb17"
   license "Apache-2.0"
-  revision 3
+  revision 4
   version_scheme 1
 
   head "https://github.com/gazebosim/gz-transport.git", branch: "ign-transport11"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "433549be993bfdd11c36d684b1d00cb9c7e37759100964e7191c4066897268b0"
+    sha256 arm64_sequoia: "f25038c3400001c21043a5af14d484a99a2f030ad65f9e857325ab9cdb7014ed"
+  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 

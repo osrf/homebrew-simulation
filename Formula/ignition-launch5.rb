@@ -4,9 +4,15 @@ class IgnitionLaunch5 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-launch/releases/ignition-launch-5.3.1.tar.bz2"
   sha256 "abb724f65e820b04c056ee2e9329bc749dffcd6fc8e481eb9e4f83a719fb5492"
   license "Apache-2.0"
-  revision 15
+  revision 16
 
   head "https://github.com/gazebosim/gz-launch.git", branch: "ign-launch5"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "95f306289b42a0f5ec68b736f6d17833dee5055ca4ab26a5d2d871904d1aa235"
+    sha256 arm64_sequoia: "20b537473a16fb98289437c14acab51512ed1168bcb1f569f9f19578d3497a6e"
+  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
