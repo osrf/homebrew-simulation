@@ -4,9 +4,15 @@ class GzLaunch7 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-launch/releases/gz-launch-7.1.2.tar.bz2"
   sha256 "d47e393e50b8da244562f7b75c8dc4f9882c966d0331c53bec107f6bf7d95a0f"
   license "Apache-2.0"
-  revision 15
+  revision 16
 
   head "https://github.com/gazebosim/gz-launch.git", branch: "gz-launch7"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "2d19699db8a32d540043c5319b16f0d979ff703da23c66b62a8e21d92c94744f"
+    sha256 arm64_sequoia: "73454fbc8623167d0803f3167e6274b6b4e6d0cb72c9d0d8583b24c44428b388"
+  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 

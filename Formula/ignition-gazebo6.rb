@@ -4,9 +4,15 @@ class IgnitionGazebo6 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-sim/releases/ignition-gazebo-6.18.0.tar.bz2"
   sha256 "9d3bbadc1a9c780b179890f4ac5978195d98a7a12f4cc23614d895276774fc99"
   license "Apache-2.0"
-  revision 15
+  revision 16
 
   head "https://github.com/gazebosim/gz-sim.git", branch: "ign-gazebo6"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "87989861c35ae76fee53d65527e395b827089a914d2147ceb50cd19f9c83dd4d"
+    sha256 arm64_sequoia: "9e0ebbd9330c25248cf212510beb5cdd3d8addde85c9070b4db73336a8d6f92e"
+  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 
