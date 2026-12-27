@@ -4,9 +4,15 @@ class GzFuelTools9 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-fuel-tools/releases/gz-fuel_tools-9.1.1.tar.bz2"
   sha256 "3189166d4b0078c0b9d98de178e5496a1cc28b88fbd1124603376181b5a053f5"
   license "Apache-2.0"
-  revision 48
+  revision 49
 
   head "https://github.com/gazebosim/gz-fuel-tools.git", branch: "gz-fuel-tools9"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 cellar: :any, arm64_tahoe:   "9610d5a4a8dbe030356b67ac6dfc61b22e3918ab9e106ac91cc932377e161f56"
+    sha256 cellar: :any, arm64_sequoia: "4c4d87d97acfcc0c5f50c8af437d5cc2c271feb561334fa1fd37bcdae55f00d1"
+  end
 
   deprecate! date: "2027-01-10", because: "freeimage is disabled"
 

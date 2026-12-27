@@ -4,9 +4,15 @@ class GzGui10 < Formula
   url "https://osrf-distributions.s3.amazonaws.com/gz-gui/releases/gz-gui-10.2.0.tar.bz2"
   sha256 "371763062658782d04db5e768bc8d2db2ab20cca50af7e4e1700db8103dbffc5"
   license "Apache-2.0"
-  revision 3
+  revision 4
 
   head "https://github.com/gazebosim/gz-gui.git", branch: "gz-gui10"
+
+  bottle do
+    root_url "https://osrf-distributions.s3.amazonaws.com/bottles-simulation"
+    sha256 arm64_tahoe:   "f4d31237bdb24f2ddb1966dfdc7679623e969446facdd1c1e5e30cd026f83fa8"
+    sha256 arm64_sequoia: "452dd9f9c09ab5292a71b2b2d461f02912fa9ec66dfe6f74a966d79092162bdf"
+  end
 
   depends_on "cmake" => [:build, :test]
   depends_on "pkgconf" => [:build, :test]
